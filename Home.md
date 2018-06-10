@@ -3,4 +3,4 @@ Welcome to the GPSService wiki!
 PCで採取したリアルタイムデータに位置情報を付加するためにソケット通信でPCに位置情報を送り続けるというAndroid用のアプリ。
 Android 4.xの時代に作ったもので最終版でも2012年の作成なので現在のAndroid StudioではBuildは通らないはず。
 そのうち現行用でも使えるようにするかも。
-セットで作ったPC側のプログラムもそのうちアップする予定。
+セットで作ったPC側のプログラムはPcGeigerWithAndroidGPSとして公開中。
